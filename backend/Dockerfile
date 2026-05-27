@@ -28,7 +28,7 @@ WORKDIR /app
 # rebuilding deps when pyproject changes.
 COPY pyproject.toml /app/pyproject.toml
 COPY app /app/app
-RUN pip install -e .
+RUN pip install --upgrade pip && pip install .
 
 EXPOSE 8000
 
