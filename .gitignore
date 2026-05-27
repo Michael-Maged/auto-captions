@@ -1,8 +1,24 @@
-.superpowers/
+# Runtime data
 data/
+.superpowers/
+
+# Secrets
 .env
+
+# Python
 .venv/
-node_modules/
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Editor / OS
 .DS_Store
+.idea/
+.vscode/
