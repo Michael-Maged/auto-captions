@@ -11,7 +11,7 @@ See `docs/superpowers/specs/2026-05-27-auto-captions-design.md` for the full des
 - Docker Desktop for Windows with WSL2 backend enabled
 - NVIDIA GPU with up-to-date drivers
 - NVIDIA Container Toolkit (so Docker can use the GPU). Verify with:
-  `docker run --rm --gpus all nvidia/cuda:12.2.0-base-ubuntu22.04 nvidia-smi`
+  `docker run --rm --gpus all nvidia/cuda:12.1.1-base-ubuntu22.04 nvidia-smi`
 - Node 20+ for frontend dev
 - Python 3.11+ (optional — only for running backend tests outside Docker)
 
