@@ -366,8 +366,8 @@ the test loudly.
 - Quality (CRF slider 18–28, default 20)
 - Filename
 - "Render Video" button → `POST /api/projects/{id}/render`
-- Below: render history for this project (each completed render with
-  timestamp + download button)
+- Below: last render status (timestamp + download button). Each render
+  overwrites the previous `output.mp4`; no multi-render history in v1.
 
 ### 6.3 Timeline (bottom)
 
