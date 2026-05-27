@@ -1,0 +1,5 @@
+:root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme: dark; }
+body { margin: 0; background: #111; color: #eee; }
+main { padding: 2rem; max-width: 720px; margin: 0 auto; }
+.status-ok { color: #4ade80; }
+.status-bad { color: #f87171; }
